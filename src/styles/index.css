@@ -1,0 +1,238 @@
+@import 'tailwindcss';
+@import '@fontsource/barlow/400.css';
+@import '@fontsource/barlow/500.css';
+@import '@fontsource/barlow/600.css';
+@import '@fontsource/barlow/700.css';
+@import '@fontsource/barlow/400-italic.css';
+@import '@fontsource/barlow-condensed/500.css';
+@import '@fontsource/barlow-condensed/600.css';
+@import '@fontsource/barlow-condensed/700.css';
+@import '@fontsource-variable/source-serif-4/wght-italic.css';
+@import 'maplibre-gl/dist/maplibre-gl.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  Identidad visual: carta náutica. Tinta azul marino sobre papel de carta, tierra en ante,
+  aguas someras en azul y el magenta de las cartas náuticas como acento (rumbos, rosas de
+  los vientos y límites). Los nombres de elementos de agua van en cursiva serif, como en la
+  cartografía tradicional.
+*/
+@theme {
+  --font-sans: 'Barlow', system-ui, sans-serif;
+  --font-condensed: 'Barlow Condensed', 'Barlow', system-ui, sans-serif;
+  --font-serif: 'Source Serif 4 Variable', Georgia, serif;
+
+  --color-paper: #f4f8f9;
+  --color-paper-2: #e8f0f2;
+  --color-ink: #12324a;
+  --color-ink-soft: #3d5a6e;
+  --color-ink-faint: #7a93a3;
+  --color-rule: #c9d8de;
+  --color-land: #efe4c3;
+  --color-land-line: #a99b78;
+  --color-sea: #cfe5ef;
+  --color-sea-deep: #a9cfe2;
+  --color-chart: #a3166f;
+  --color-chart-soft: #f4dbe9;
+  --color-ok: #23805f;
+  --color-ok-soft: #d8efe5;
+  --color-bad: #c43c32;
+  --color-bad-soft: #f7dcd8;
+  --color-warn: #b8741a;
+
+  --color-cat-paises: #a6266e;
+  --color-cat-rios: #1f6fb2;
+  --color-cat-montes: #8a5a2b;
+  --color-cat-miscelanea: #2e7d6b;
+  --color-cat-espana: #b8322a;
+  --color-cat-galicia: #2f7c4f;
+  --color-cat-desafio: #c7781a;
+  --color-cat-progreso: #3b4d8f;
+
+  /* Niveles de dominio: rampa ordinal de un solo tono (validada con el método de dataviz). */
+  --color-m0: #dde6e9;
+  --color-m1: #d877ac;
+  --color-m2: #bd4a8f;
+  --color-m3: #951464;
+  --color-m4: #560c3e;
+  --color-series: #1f6fb2;
+  /* Tres colores categóricos para superponer siluetas (paleta de referencia validada). */
+  --color-cmp-1: #257de0;
+  --color-cmp-2: #f47230;
+  --color-cmp-3: #00b894;
+
+  --radius-card: 14px;
+  --shadow-lift: 0 1px 0 rgb(18 50 74 / 0.08), 0 6px 18px -10px rgb(18 50 74 / 0.35);
+}
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+  --color-paper: #0b1a26;
+  --color-paper-2: #112637;
+  --color-ink: #e2edf2;
+  --color-ink-soft: #a9c0cd;
+  --color-ink-faint: #6f8a9b;
+  --color-rule: #24425a;
+  --color-land: #253038;
+  --color-land-line: #586874;
+  --color-sea: #0f2a3c;
+  --color-sea-deep: #0b2131;
+  --color-chart: #e06bb4;
+  --color-chart-soft: #3a1f33;
+  --color-ok: #4cc497;
+  --color-ok-soft: #12342a;
+  --color-bad: #f0776c;
+  --color-bad-soft: #3c1c1a;
+  --color-warn: #e3a44a;
+  --color-m0: #1b3446;
+  --color-m1: #9a3d79;
+  --color-m2: #bb5394;
+  --color-m3: #db77b2;
+  --color-m4: #f6acd8;
+  --color-series: #5fb0e6;
+  --color-cmp-1: #338ced;
+  --color-cmp-2: #e76624;
+  --color-cmp-3: #00a888;
+  --shadow-lift: 0 1px 0 rgb(0 0 0 / 0.3), 0 8px 22px -12px rgb(0 0 0 / 0.7);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+/* Cuadrícula de carta muy tenue de fondo. */
+.chart-grid {
+  background-image:
+    linear-gradient(var(--color-rule) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-rule) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-position: -1px -1px;
+}
+
+.chart-grid-soft {
+  background-image:
+    linear-gradient(color-mix(in oklab, var(--color-rule) 50%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in oklab, var(--color-rule) 50%, transparent) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.hydro {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.num {
+  font-family: var(--font-condensed);
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-chart);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+button {
+  cursor: pointer;
+}
+
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom), 12px);
+}
+
+.safe-top {
+  padding-top: max(env(safe-area-inset-top), 0px);
+}
+
+/* Barra de escala cartográfica usada como barra de progreso. */
+.scalebar {
+  --seg: 10%;
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--bar-color, var(--color-ink)) 0 var(--seg),
+    transparent var(--seg) calc(var(--seg) * 2)
+  );
+}
+
+@keyframes needle-settle {
+  0% {
+    transform: rotate(-140deg);
+  }
+  60% {
+    transform: rotate(18deg);
+  }
+  80% {
+    transform: rotate(-6deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.needle-settle {
+  animation: needle-settle 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  transform-origin: 50% 50%;
+}
+
+@keyframes pop-in {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.pop-in {
+  animation: pop-in 0.22s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .needle-settle,
+  .pop-in {
+    animation: none;
+  }
+}
+
+.maplibregl-ctrl-attrib {
+  font-family: var(--font-sans);
+  font-size: 11px;
+}
+
+.maplibregl-ctrl-group {
+  background: var(--color-paper) !important;
+  border: 1px solid var(--color-rule);
+  box-shadow: none !important;
+}
+
+/* En pantallas táctiles se amplía con los dedos: los botones de zoom sobran. */
+@media (pointer: coarse) {
+  .maplibregl-ctrl-group {
+    display: none;
+  }
+}
+
+.dark .maplibregl-ctrl-group button .maplibregl-ctrl-icon {
+  filter: invert(1);
+}
