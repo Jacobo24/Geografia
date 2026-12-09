@@ -1,0 +1,147 @@
+{
+  "paises": {
+    "title": "Países y territorios del mundo",
+    "noun": "país",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "mundo-paises",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [
+      {
+        "key": "capital",
+        "label": "Capital",
+        "type": "text"
+      },
+      {
+        "key": "continent",
+        "label": "Continente",
+        "type": "continent"
+      },
+      {
+        "key": "region",
+        "label": "Región",
+        "type": "text"
+      },
+      {
+        "key": "population",
+        "label": "Población",
+        "type": "number",
+        "unit": "hab.",
+        "yearKey": "populationYear",
+        "sourceKey": "populationSource"
+      },
+      {
+        "key": "area",
+        "label": "Superficie",
+        "type": "number",
+        "unit": "km²",
+        "sourceKey": "areaSource"
+      },
+      {
+        "key": "neighbors",
+        "label": "Fronteras terrestres",
+        "type": "refs"
+      },
+      {
+        "key": "landlocked",
+        "label": "Sin salida al mar",
+        "type": "bool"
+      },
+      {
+        "key": "parent",
+        "label": "Depende de",
+        "type": "text"
+      }
+    ],
+    "sources": [
+      "naturalearth",
+      "mledoze",
+      "worldbank",
+      "rae"
+    ]
+  },
+  "capitales": {
+    "title": "Capitales del mundo",
+    "noun": "capital",
+    "gender": "f",
+    "geometry": "point",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [
+      {
+        "key": "country",
+        "label": "País",
+        "type": "text"
+      },
+      {
+        "key": "continent",
+        "label": "Continente",
+        "type": "continent"
+      },
+      {
+        "key": "otherCapitals",
+        "label": "Otras capitales",
+        "type": "list"
+      }
+    ],
+    "sources": [
+      "naturalearth",
+      "rae"
+    ]
+  },
+  "continentes": {
+    "title": "Continentes",
+    "noun": "continente",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "mundo-continentes",
+    "view": [
+      -170,
+      -60,
+      190,
+      80
+    ],
+    "fields": [
+      {
+        "key": "countriesCount",
+        "label": "Estados soberanos",
+        "type": "number"
+      },
+      {
+        "key": "population",
+        "label": "Población",
+        "type": "number",
+        "unit": "hab.",
+        "year": 2025,
+        "note": "Suma de la población de los Estados cuyo continente principal es este (Banco Mundial)."
+      },
+      {
+        "key": "area",
+        "label": "Superficie",
+        "type": "number",
+        "unit": "km²",
+        "approx": true,
+        "source": "calculada"
+      },
+      {
+        "key": "countries",
+        "label": "Países",
+        "type": "refs"
+      }
+    ],
+    "sources": [
+      "naturalearth",
+      "worldbank",
+      "calculada"
+    ]
+  }
+}

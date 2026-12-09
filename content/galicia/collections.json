@@ -1,0 +1,347 @@
+{
+  "galicia-provincias": {
+    "title": "Provincias de Galicia",
+    "noun": "provincia",
+    "gender": "f",
+    "geometry": "polygon",
+    "layer": "galicia-provincias",
+    "view": [
+      -9.4,
+      41.8,
+      -6.7,
+      43.8
+    ],
+    "fields": [
+      {
+        "key": "capital",
+        "label": "Capital",
+        "type": "text"
+      },
+      {
+        "key": "comarcasCount",
+        "label": "Comarcas",
+        "type": "number"
+      },
+      {
+        "key": "concellosCount",
+        "label": "Municipios",
+        "type": "number"
+      },
+      {
+        "key": "area",
+        "label": "Superficie",
+        "type": "number",
+        "unit": "km²",
+        "approx": true,
+        "sourceKey": "areaSource"
+      }
+    ],
+    "sources": [
+      "ign"
+    ]
+  },
+  "galicia-comarcas": {
+    "title": "Comarcas de Galicia",
+    "noun": "comarca",
+    "gender": "f",
+    "geometry": "polygon",
+    "layer": "galicia-comarcas",
+    "view": [
+      -9.4,
+      41.8,
+      -6.7,
+      43.8
+    ],
+    "fields": [
+      {
+        "key": "province",
+        "label": "Provincia",
+        "type": "text"
+      },
+      {
+        "key": "concellos",
+        "label": "Municipios",
+        "type": "list"
+      },
+      {
+        "key": "area",
+        "label": "Superficie",
+        "type": "number",
+        "unit": "km²",
+        "approx": true,
+        "sourceKey": "areaSource"
+      }
+    ],
+    "sources": [
+      "xunta-comarcas",
+      "ign"
+    ]
+  },
+  "galicia-concellos": {
+    "title": "Municipios de Galicia",
+    "noun": "municipio",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "galicia-concellos",
+    "view": [
+      -9.4,
+      41.8,
+      -6.7,
+      43.8
+    ],
+    "fields": [
+      {
+        "key": "province",
+        "label": "Provincia",
+        "type": "text"
+      },
+      {
+        "key": "comarca",
+        "label": "Comarca",
+        "type": "text"
+      },
+      {
+        "key": "population",
+        "label": "Población",
+        "type": "number",
+        "unit": "hab.",
+        "yearKey": "populationYear",
+        "sourceKey": "populationSource"
+      },
+      {
+        "key": "area",
+        "label": "Superficie",
+        "type": "number",
+        "unit": "km²",
+        "approx": true,
+        "sourceKey": "areaSource"
+      }
+    ],
+    "sources": [
+      "ign",
+      "ine",
+      "xunta-comarcas"
+    ]
+  },
+  "galicia-rios": {
+    "title": "Ríos de Galicia",
+    "noun": "río",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "galicia-concellos",
+    "lineLayer": "galicia-rios",
+    "view": [
+      -9.4,
+      41.8,
+      -6.7,
+      43.8
+    ],
+    "fields": [
+      {
+        "key": "length",
+        "label": "Longitud",
+        "type": "number",
+        "unit": "km",
+        "sourceKey": "lengthSource"
+      },
+      {
+        "key": "source",
+        "label": "Nacimiento",
+        "type": "text"
+      },
+      {
+        "key": "mouth",
+        "label": "Desembocadura",
+        "type": "text"
+      },
+      {
+        "key": "provinces",
+        "label": "Provincias",
+        "type": "text"
+      },
+      {
+        "key": "concellos",
+        "label": "Municipio de la desembocadura",
+        "type": "list"
+      }
+    ],
+    "locationNote": "El Miño y el Sil se dibujan con su recorrido; el resto se localiza por el municipio de su desembocadura.",
+    "sources": [
+      "ign",
+      "naturalearth",
+      "ine"
+    ]
+  },
+  "galicia-rias": {
+    "title": "Rías de Galicia",
+    "noun": "ría",
+    "gender": "f",
+    "geometry": "polygon",
+    "layer": "galicia-concellos",
+    "view": [
+      -9.4,
+      41.8,
+      -6.7,
+      43.8
+    ],
+    "fields": [
+      {
+        "key": "group",
+        "label": "Grupo",
+        "type": "text"
+      },
+      {
+        "key": "river",
+        "label": "Río principal",
+        "type": "text"
+      },
+      {
+        "key": "concellos",
+        "label": "Municipios ribereños",
+        "type": "list"
+      }
+    ],
+    "locationNote": "Se localiza por los municipios de sus orillas.",
+    "sources": [
+      "ign"
+    ]
+  },
+  "galicia-cabos": {
+    "title": "Cabos de Galicia",
+    "noun": "cabo",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "galicia-concellos",
+    "view": [
+      -9.4,
+      41.8,
+      -6.7,
+      43.8
+    ],
+    "fields": [
+      {
+        "key": "concellos",
+        "label": "Municipio",
+        "type": "list"
+      }
+    ],
+    "locationNote": "Se localiza por el municipio en el que se encuentra.",
+    "sources": [
+      "ign"
+    ]
+  },
+  "galicia-illas": {
+    "title": "Islas de Galicia",
+    "noun": "isla",
+    "gender": "f",
+    "geometry": "polygon",
+    "layer": "galicia-concellos",
+    "view": [
+      -9.4,
+      41.8,
+      -6.7,
+      43.8
+    ],
+    "fields": [
+      {
+        "key": "concellos",
+        "label": "Municipio",
+        "type": "list"
+      }
+    ],
+    "locationNote": "Se localiza por el municipio al que pertenece.",
+    "sources": [
+      "ign"
+    ]
+  },
+  "galicia-praias": {
+    "title": "Playas de Galicia",
+    "noun": "playa",
+    "gender": "f",
+    "geometry": "polygon",
+    "layer": "galicia-concellos",
+    "view": [
+      -9.4,
+      41.8,
+      -6.7,
+      43.8
+    ],
+    "fields": [
+      {
+        "key": "concellos",
+        "label": "Municipio",
+        "type": "list"
+      }
+    ],
+    "locationNote": "Se localiza por el municipio en el que se encuentra.",
+    "sources": [
+      "ign"
+    ]
+  },
+  "galicia-serras": {
+    "title": "Montes y sierras de Galicia",
+    "noun": "sierra",
+    "gender": "f",
+    "geometry": "polygon",
+    "layer": "galicia-concellos",
+    "view": [
+      -9.4,
+      41.8,
+      -6.7,
+      43.8
+    ],
+    "fields": [
+      {
+        "key": "peak",
+        "label": "Cima principal",
+        "type": "text"
+      },
+      {
+        "key": "elevation",
+        "label": "Altitud de la cima",
+        "type": "number",
+        "unit": "m",
+        "sourceKey": "elevationSource"
+      },
+      {
+        "key": "concellos",
+        "label": "Municipios",
+        "type": "list"
+      }
+    ],
+    "locationNote": "Se localiza por los municipios que ocupa.",
+    "sources": [
+      "ign",
+      "techos"
+    ]
+  },
+  "galicia-espazos": {
+    "title": "Espacios naturales de Galicia",
+    "noun": "espacio natural",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "galicia-concellos",
+    "view": [
+      -9.4,
+      41.8,
+      -6.7,
+      43.8
+    ],
+    "fields": [
+      {
+        "key": "kind",
+        "label": "Figura",
+        "type": "text"
+      },
+      {
+        "key": "concellos",
+        "label": "Municipios",
+        "type": "list"
+      }
+    ],
+    "locationNote": "Se localiza por los municipios que ocupa.",
+    "sources": [
+      "ign"
+    ]
+  }
+}

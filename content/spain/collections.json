@@ -1,0 +1,423 @@
+{
+  "espana-ccaa": {
+    "title": "Comunidades autónomas",
+    "noun": "comunidad autónoma",
+    "gender": "f",
+    "geometry": "polygon",
+    "layer": "espana-ccaa",
+    "view": [
+      -10,
+      35.5,
+      4.6,
+      44
+    ],
+    "insetCanarias": true,
+    "fields": [
+      {
+        "key": "capital",
+        "label": "Capital",
+        "type": "text"
+      },
+      {
+        "key": "otherCapitals",
+        "label": "Capitalidad compartida con",
+        "type": "list"
+      },
+      {
+        "key": "provinces",
+        "label": "Provincias",
+        "type": "refs"
+      },
+      {
+        "key": "area",
+        "label": "Superficie",
+        "type": "number",
+        "unit": "km²",
+        "approx": true,
+        "sourceKey": "areaSource"
+      }
+    ],
+    "sources": [
+      "ign"
+    ]
+  },
+  "espana-provincias": {
+    "title": "Provincias de España",
+    "noun": "provincia",
+    "gender": "f",
+    "geometry": "polygon",
+    "layer": "espana-provincias",
+    "view": [
+      -10,
+      35.5,
+      4.6,
+      44
+    ],
+    "insetCanarias": true,
+    "fields": [
+      {
+        "key": "capital",
+        "label": "Capital",
+        "type": "text"
+      },
+      {
+        "key": "ccaa",
+        "label": "Comunidad autónoma",
+        "type": "text"
+      },
+      {
+        "key": "area",
+        "label": "Superficie",
+        "type": "number",
+        "unit": "km²",
+        "approx": true,
+        "sourceKey": "areaSource"
+      },
+      {
+        "key": "highestPeak",
+        "label": "Techo provincial",
+        "type": "text"
+      },
+      {
+        "key": "highestPeakElevation",
+        "label": "Altitud del techo",
+        "type": "number",
+        "unit": "m",
+        "source": "techos"
+      }
+    ],
+    "sources": [
+      "ign",
+      "techos"
+    ]
+  },
+  "espana-capitales": {
+    "title": "Capitales de provincia y de comunidad",
+    "noun": "capital",
+    "gender": "f",
+    "geometry": "point",
+    "view": [
+      -10,
+      35.5,
+      4.6,
+      44
+    ],
+    "insetCanarias": true,
+    "fields": [
+      {
+        "key": "province",
+        "label": "Provincia",
+        "type": "text"
+      },
+      {
+        "key": "ccaa",
+        "label": "Comunidad autónoma",
+        "type": "text"
+      },
+      {
+        "key": "autonomicOf",
+        "label": "Capital autonómica de",
+        "type": "text"
+      }
+    ],
+    "sources": [
+      "ign",
+      "naturalearth"
+    ]
+  },
+  "espana-ciudades": {
+    "title": "Principales ciudades de España",
+    "noun": "ciudad",
+    "gender": "f",
+    "geometry": "point",
+    "view": [
+      -10,
+      35.5,
+      4.6,
+      44
+    ],
+    "insetCanarias": true,
+    "fields": [
+      {
+        "key": "province",
+        "label": "Provincia",
+        "type": "text"
+      },
+      {
+        "key": "ccaa",
+        "label": "Comunidad autónoma",
+        "type": "text"
+      },
+      {
+        "key": "population",
+        "label": "Población del municipio",
+        "type": "number",
+        "unit": "hab.",
+        "yearKey": "populationYear",
+        "sourceKey": "populationSource"
+      }
+    ],
+    "sources": [
+      "ine",
+      "ign",
+      "naturalearth"
+    ]
+  },
+  "espana-rios": {
+    "title": "Ríos de España",
+    "noun": "río",
+    "gender": "m",
+    "geometry": "line",
+    "layer": "espana-rios",
+    "view": [
+      -10,
+      35.5,
+      4.6,
+      44
+    ],
+    "fields": [
+      {
+        "key": "length",
+        "label": "Longitud",
+        "type": "number",
+        "unit": "km",
+        "sourceKey": "lengthSource"
+      },
+      {
+        "key": "vertiente",
+        "label": "Vertiente",
+        "type": "text"
+      },
+      {
+        "key": "source",
+        "label": "Nacimiento",
+        "type": "text"
+      },
+      {
+        "key": "mouth",
+        "label": "Desembocadura",
+        "type": "text"
+      },
+      {
+        "key": "cities",
+        "label": "Ciudades",
+        "type": "list"
+      }
+    ],
+    "sources": [
+      "naturalearth",
+      "ine"
+    ]
+  },
+  "espana-picos": {
+    "title": "Montes y picos de España",
+    "noun": "pico",
+    "gender": "m",
+    "geometry": "point",
+    "view": [
+      -10,
+      35.5,
+      4.6,
+      44
+    ],
+    "insetCanarias": true,
+    "fields": [
+      {
+        "key": "elevation",
+        "label": "Altitud",
+        "type": "number",
+        "unit": "m",
+        "sourceKey": "elevationSource"
+      },
+      {
+        "key": "system",
+        "label": "Sistema montañoso",
+        "type": "text"
+      },
+      {
+        "key": "province",
+        "label": "Provincia",
+        "type": "text"
+      }
+    ],
+    "sources": [
+      "naturalearth",
+      "ine"
+    ]
+  },
+  "espana-sistemas": {
+    "title": "Sistemas montañosos de España",
+    "noun": "sistema montañoso",
+    "gender": "m",
+    "geometry": "point",
+    "view": [
+      -10,
+      35.5,
+      4.6,
+      44
+    ],
+    "insetCanarias": true,
+    "fields": [
+      {
+        "key": "highest",
+        "label": "Cima más alta",
+        "type": "text"
+      },
+      {
+        "key": "highestElevation",
+        "label": "Altitud",
+        "type": "number",
+        "unit": "m"
+      }
+    ],
+    "sources": [
+      "naturalearth"
+    ]
+  },
+  "espana-mares": {
+    "title": "Mares, golfos y estrechos de España",
+    "noun": "mar, golfo o estrecho",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "espana-mares",
+    "view": [
+      -19,
+      26,
+      6,
+      46
+    ],
+    "fields": [],
+    "sources": [
+      "naturalearth"
+    ]
+  },
+  "espana-cabos": {
+    "title": "Cabos de España",
+    "noun": "cabo",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "espana-municipios",
+    "view": [
+      -10,
+      35.5,
+      4.6,
+      44
+    ],
+    "fields": [
+      {
+        "key": "municipios",
+        "label": "Municipio",
+        "type": "list"
+      },
+      {
+        "key": "province",
+        "label": "Provincia",
+        "type": "text"
+      }
+    ],
+    "locationNote": "Se localiza por el término municipal en el que se encuentra.",
+    "sources": [
+      "ign"
+    ]
+  },
+  "espana-costas": {
+    "title": "Costas de España",
+    "noun": "costa",
+    "gender": "f",
+    "geometry": "polygon",
+    "layer": "espana-provincias",
+    "view": [
+      -10,
+      35.5,
+      4.6,
+      44
+    ],
+    "fields": [
+      {
+        "key": "provinces",
+        "label": "Provincias",
+        "type": "text"
+      }
+    ],
+    "locationNote": "Se localiza por las provincias que recorre.",
+    "sources": [
+      "ign"
+    ]
+  },
+  "espana-islas": {
+    "title": "Islas de España",
+    "noun": "isla",
+    "gender": "f",
+    "geometry": "polygon",
+    "layer": "espana-islas",
+    "view": [
+      -18.5,
+      27.5,
+      4.5,
+      40.2
+    ],
+    "fields": [
+      {
+        "key": "archipelago",
+        "label": "Archipiélago",
+        "type": "text"
+      },
+      {
+        "key": "province",
+        "label": "Provincia",
+        "type": "text"
+      },
+      {
+        "key": "area",
+        "label": "Superficie",
+        "type": "number",
+        "unit": "km²",
+        "approx": true,
+        "sourceKey": "areaSource"
+      },
+      {
+        "key": "municipalitiesCount",
+        "label": "Municipios",
+        "type": "number"
+      }
+    ],
+    "sources": [
+      "ign",
+      "calculada"
+    ]
+  },
+  "espana-parques": {
+    "title": "Parques nacionales de España",
+    "noun": "parque nacional",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "espana-municipios",
+    "view": [
+      -18.5,
+      27.5,
+      4.6,
+      44
+    ],
+    "fields": [
+      {
+        "key": "year",
+        "label": "Declarado en",
+        "type": "year"
+      },
+      {
+        "key": "ccaa",
+        "label": "Comunidad autónoma",
+        "type": "text"
+      },
+      {
+        "key": "municipios",
+        "label": "Municipios de referencia",
+        "type": "list"
+      }
+    ],
+    "locationNote": "Se localiza por uno o varios de los términos municipales que ocupa.",
+    "sources": [
+      "ign"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "naturalearth": {
+    "title": "Natural Earth v5.1.2 (vectores 1:10m y 1:50m)",
+    "url": "https://www.naturalearthdata.com/",
+    "license": "Dominio público",
+    "note": "Geometrías de países, ríos, lagos, mares, cordilleras, desiertos e islas; coordenadas de ciudades, picos y cabos; nombres en español (NAME_ES)."
+  },
+  "mledoze": {
+    "title": "mledoze/countries v5.1.0 (paquete npm world-countries)",
+    "url": "https://github.com/mledoze/countries",
+    "license": "ODbL 1.0",
+    "note": "Superficie total de cada país, fronteras terrestres (países vecinos), región y subregión."
+  },
+  "worldbank": {
+    "title": "Banco Mundial, World Development Indicators: población total (SP.POP.TOTL)",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "license": "CC BY 4.0 (paquete DataHub core/population)",
+    "note": "Estimaciones a mitad de año. Se usa el año más reciente disponible para cada país."
+  },
+  "rae": {
+    "title": "Ortografía de la lengua española (RAE y ASALE, 2010), apéndice 5: países y capitales; recomendaciones de FundéuRAE",
+    "url": "https://www.rae.es/ortograf%C3%ADa/ap%C3%A9ndice-5-lista-de-pa%C3%ADses-y-capitales-con-sus-gentilicios",
+    "note": "Forma española de los nombres de países y capitales."
+  },
+  "ign": {
+    "title": "Instituto Geográfico Nacional (IGN), Equipamiento Geográfico de Referencia Nacional, vía es-atlas v0.6.0",
+    "url": "https://github.com/martgnz/es-atlas",
+    "license": "CC BY 4.0 (scne.es)",
+    "note": "Límites de comunidades autónomas, provincias y municipios de España."
+  },
+  "ine": {
+    "title": "Instituto Nacional de Estadística (INE): cifras oficiales de población (Padrón municipal)",
+    "url": "https://www.ine.es/dynt3/inebase/index.htm?padre=517",
+    "note": "Población a 1 de enero del año indicado en cada dato. Longitud de los principales ríos: Anuario Estadístico de España, «Cuadro sinóptico de los principales ríos españoles»; altitud del Teide (3715 m)."
+  },
+  "xunta-comarcas": {
+    "title": "Decreto 65/1997, do 20 de febreiro, polo que se aproba definitivamente o mapa comarcal de Galicia (DOG núm. 63, 3-4-1997)",
+    "url": "https://www.xunta.gal/dog/Publicados/1997/19970403/Anuncio1051E_gl.html",
+    "note": "Composición de las 53 comarcas gallegas. Fusiones posteriores: Oza-Cesuras (2013) y Cerdedo-Cotobade (2016)."
+  },
+  "usatlas": {
+    "title": "U.S. Census Bureau, cartographic boundary files, vía us-atlas v3.0.1 / Natural Earth admin-1",
+    "url": "https://github.com/topojson/us-atlas",
+    "license": "Dominio público"
+  },
+  "unwup": {
+    "title": "Naciones Unidas, World Urbanization Prospects 2018 (proyección de la aglomeración urbana para 2025, recogida en Natural Earth)",
+    "url": "https://population.un.org/wup/",
+    "note": "Población de aglomeraciones urbanas; no coincide con la del municipio."
+  },
+  "calculada": {
+    "title": "Cálculo propio a partir de la geometría",
+    "note": "Superficies geodésicas calculadas sobre la geometría simplificada (esfera de radio 6371 km). Son aproximadas y sirven para comparar."
+  },
+  "wp-sistemas": {
+    "title": "Wikipedia (en), «List of river systems by length»",
+    "url": "https://en.wikipedia.org/wiki/List_of_river_systems_by_length",
+    "note": "Consultada en diciembre de 2026. Longitudes de ríos de más de 1000 km; algunas se refieren al sistema fluvial completo."
+  },
+  "wp-europa": {
+    "title": "Wikipedia (en), «List of rivers of Europe»",
+    "url": "https://en.wikipedia.org/wiki/List_of_rivers_of_Europe",
+    "note": "Consultada en diciembre de 2026. Longitudes de ríos europeos."
+  },
+  "britannica": {
+    "title": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/",
+    "note": "Artículos de cada río (por ejemplo, Po: 652 km)."
+  },
+  "wp-cumbres": {
+    "title": "Wikipedia (en), «List of highest mountains on Earth»",
+    "url": "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth",
+    "note": "Consultada en diciembre de 2026. Altitud y coordenadas de los ochomiles."
+  },
+  "wp-islas": {
+    "title": "Wikipedia (en), «List of islands by area»",
+    "url": "https://en.wikipedia.org/wiki/List_of_islands_by_area",
+    "note": "Consultada en diciembre de 2026. Superficie de las mayores islas."
+  },
+  "wikipedia-continentes": {
+    "title": "Wikipedia (en), «Continent»",
+    "url": "https://en.wikipedia.org/wiki/Continent",
+    "note": "Consultada en diciembre de 2026. Superficie de referencia de los continentes."
+  },
+  "techos": {
+    "title": "José Martínez Hernández, «Los techos de España», 2.ª ed., Desnivel, 2001",
+    "url": "https://pyrenaica.emf.eus/wp-content/uploads/2022/03/techosespana2001.pdf",
+    "note": "Cima más alta de cada provincia, con las correcciones del autor."
+  }
+}

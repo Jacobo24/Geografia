@@ -1,0 +1,581 @@
+{
+  "rios-mundo": {
+    "title": "Ríos del mundo",
+    "noun": "río",
+    "gender": "m",
+    "geometry": "line",
+    "layer": "mundo-rios",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [
+      {
+        "key": "length",
+        "label": "Longitud",
+        "type": "number",
+        "unit": "km",
+        "sourceKey": "lengthSource",
+        "noteKey": "lengthNote"
+      },
+      {
+        "key": "continent",
+        "label": "Continente",
+        "type": "continent"
+      },
+      {
+        "key": "countriesList",
+        "label": "Países",
+        "type": "refs"
+      },
+      {
+        "key": "source",
+        "label": "Nacimiento",
+        "type": "text"
+      },
+      {
+        "key": "mouth",
+        "label": "Desembocadura",
+        "type": "text"
+      },
+      {
+        "key": "cities",
+        "label": "Ciudades",
+        "type": "list"
+      }
+    ],
+    "sources": [
+      "naturalearth",
+      "wp-sistemas",
+      "wp-europa",
+      "ine"
+    ]
+  },
+  "montes-mundo": {
+    "title": "Montes y picos del mundo",
+    "noun": "montaña",
+    "gender": "f",
+    "geometry": "point",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [
+      {
+        "key": "elevation",
+        "label": "Altitud",
+        "type": "number",
+        "unit": "m",
+        "sourceKey": "elevationSource"
+      },
+      {
+        "key": "range",
+        "label": "Cordillera",
+        "type": "text"
+      },
+      {
+        "key": "countriesList",
+        "label": "Países",
+        "type": "refs"
+      },
+      {
+        "key": "continent",
+        "label": "Continente",
+        "type": "continent"
+      },
+      {
+        "key": "type",
+        "label": "Tipo",
+        "type": "text"
+      },
+      {
+        "key": "highestOf",
+        "label": "Cima más alta de",
+        "type": "list"
+      },
+      {
+        "key": "highestIn",
+        "label": "Techo de",
+        "type": "list"
+      }
+    ],
+    "sources": [
+      "naturalearth",
+      "wp-cumbres"
+    ]
+  },
+  "cordilleras": {
+    "title": "Cordilleras y sistemas montañosos",
+    "noun": "cordillera",
+    "gender": "f",
+    "geometry": "polygon",
+    "layer": "mundo-cordilleras",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [
+      {
+        "key": "continent",
+        "label": "Continente",
+        "type": "continent"
+      },
+      {
+        "key": "highest",
+        "label": "Cima más alta (en Brújula)",
+        "type": "text"
+      },
+      {
+        "key": "highestElevation",
+        "label": "Altitud de esa cima",
+        "type": "number",
+        "unit": "m"
+      },
+      {
+        "key": "countries",
+        "label": "Países",
+        "type": "countries"
+      }
+    ],
+    "sources": [
+      "naturalearth"
+    ]
+  },
+  "volcanes": {
+    "title": "Volcanes",
+    "noun": "volcán",
+    "gender": "m",
+    "geometry": "point",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [
+      {
+        "key": "elevation",
+        "label": "Altitud",
+        "type": "number",
+        "unit": "m",
+        "sourceKey": "elevationSource"
+      },
+      {
+        "key": "countriesList",
+        "label": "Países",
+        "type": "refs"
+      },
+      {
+        "key": "continent",
+        "label": "Continente",
+        "type": "continent"
+      },
+      {
+        "key": "range",
+        "label": "Cordillera",
+        "type": "text"
+      }
+    ],
+    "sources": [
+      "naturalearth"
+    ]
+  },
+  "mares": {
+    "title": "Mares y océanos",
+    "noun": "mar u océano",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "mundo-mares",
+    "view": [
+      -170,
+      -70,
+      190,
+      85
+    ],
+    "fields": [
+      {
+        "key": "kind",
+        "label": "Tipo",
+        "type": "text"
+      }
+    ],
+    "sources": [
+      "naturalearth"
+    ]
+  },
+  "golfos": {
+    "title": "Golfos y bahías",
+    "noun": "golfo o bahía",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "mundo-golfos",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [],
+    "sources": [
+      "naturalearth"
+    ]
+  },
+  "estrechos": {
+    "title": "Estrechos y canales",
+    "noun": "estrecho o canal",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "mundo-estrechos",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [],
+    "sources": [
+      "naturalearth"
+    ]
+  },
+  "cabos": {
+    "title": "Cabos",
+    "noun": "cabo",
+    "gender": "m",
+    "geometry": "point",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [
+      {
+        "key": "countriesList",
+        "label": "País",
+        "type": "refs"
+      }
+    ],
+    "sources": [
+      "naturalearth"
+    ]
+  },
+  "cascadas": {
+    "title": "Cascadas",
+    "noun": "cascada",
+    "gender": "f",
+    "geometry": "point",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [
+      {
+        "key": "river",
+        "label": "Río",
+        "type": "text"
+      },
+      {
+        "key": "countriesList",
+        "label": "Países",
+        "type": "refs"
+      }
+    ],
+    "sources": [
+      "naturalearth"
+    ]
+  },
+  "desiertos": {
+    "title": "Desiertos",
+    "noun": "desierto",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "mundo-desiertos",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [
+      {
+        "key": "continent",
+        "label": "Continente",
+        "type": "continent"
+      },
+      {
+        "key": "countries",
+        "label": "Países",
+        "type": "countries"
+      }
+    ],
+    "sources": [
+      "naturalearth"
+    ]
+  },
+  "peninsulas": {
+    "title": "Penínsulas e istmos",
+    "noun": "península o istmo",
+    "gender": "f",
+    "geometry": "polygon",
+    "layer": "mundo-peninsulas",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [
+      {
+        "key": "continent",
+        "label": "Continente",
+        "type": "continent"
+      },
+      {
+        "key": "countries",
+        "label": "Países",
+        "type": "countries"
+      }
+    ],
+    "sources": [
+      "naturalearth"
+    ]
+  },
+  "lagos": {
+    "title": "Lagos",
+    "noun": "lago",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "mundo-lagos",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [
+      {
+        "key": "area",
+        "label": "Superficie",
+        "type": "number",
+        "unit": "km²",
+        "approx": true,
+        "sourceKey": "areaSource"
+      },
+      {
+        "key": "continent",
+        "label": "Continente",
+        "type": "continent"
+      },
+      {
+        "key": "countries",
+        "label": "Países",
+        "type": "countries"
+      }
+    ],
+    "sources": [
+      "naturalearth",
+      "calculada"
+    ]
+  },
+  "islas": {
+    "title": "Islas",
+    "noun": "isla",
+    "gender": "f",
+    "geometry": "polygon",
+    "layer": "mundo-islas",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [
+      {
+        "key": "area",
+        "label": "Superficie",
+        "type": "number",
+        "unit": "km²",
+        "sourceKey": "areaSource"
+      },
+      {
+        "key": "continent",
+        "label": "Continente",
+        "type": "continent"
+      },
+      {
+        "key": "countries",
+        "label": "País",
+        "type": "countries"
+      }
+    ],
+    "sources": [
+      "naturalearth",
+      "wp-islas",
+      "calculada"
+    ]
+  },
+  "archipielagos": {
+    "title": "Archipiélagos",
+    "noun": "archipiélago",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "mundo-archipielagos",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [
+      {
+        "key": "area",
+        "label": "Superficie de tierra",
+        "type": "number",
+        "unit": "km²",
+        "approx": true,
+        "sourceKey": "areaSource"
+      },
+      {
+        "key": "continent",
+        "label": "Continente",
+        "type": "continent"
+      },
+      {
+        "key": "countries",
+        "label": "País",
+        "type": "countries"
+      }
+    ],
+    "sources": [
+      "naturalearth",
+      "calculada"
+    ]
+  },
+  "ciudades": {
+    "title": "Ciudades importantes",
+    "noun": "ciudad",
+    "gender": "f",
+    "geometry": "point",
+    "view": [
+      -170,
+      -58,
+      190,
+      78
+    ],
+    "fields": [
+      {
+        "key": "country",
+        "label": "País",
+        "type": "text"
+      },
+      {
+        "key": "continent",
+        "label": "Continente",
+        "type": "continent"
+      },
+      {
+        "key": "population",
+        "label": "Población de la aglomeración",
+        "type": "number",
+        "unit": "hab.",
+        "approx": true,
+        "yearKey": "populationYear",
+        "sourceKey": "populationSource"
+      }
+    ],
+    "sources": [
+      "naturalearth",
+      "unwup"
+    ]
+  },
+  "eeuu-estados": {
+    "title": "Estados de Estados Unidos",
+    "noun": "estado",
+    "gender": "m",
+    "geometry": "polygon",
+    "layer": "eeuu-estados",
+    "view": [
+      -125,
+      24,
+      -66,
+      50
+    ],
+    "fields": [
+      {
+        "key": "capital",
+        "label": "Capital",
+        "type": "text"
+      },
+      {
+        "key": "postal",
+        "label": "Abreviatura",
+        "type": "text"
+      }
+    ],
+    "sources": [
+      "naturalearth"
+    ]
+  },
+  "eeuu-capitales": {
+    "title": "Capitales de los estados de EE. UU.",
+    "noun": "capital estatal",
+    "gender": "f",
+    "geometry": "point",
+    "view": [
+      -125,
+      24,
+      -66,
+      50
+    ],
+    "fields": [
+      {
+        "key": "state",
+        "label": "Estado",
+        "type": "text"
+      }
+    ],
+    "sources": [
+      "naturalearth"
+    ]
+  },
+  "eeuu-ciudades": {
+    "title": "Ciudades de Estados Unidos",
+    "noun": "ciudad",
+    "gender": "f",
+    "geometry": "point",
+    "view": [
+      -125,
+      24,
+      -66,
+      50
+    ],
+    "fields": [
+      {
+        "key": "state",
+        "label": "Estado",
+        "type": "text"
+      },
+      {
+        "key": "population",
+        "label": "Población de la aglomeración",
+        "type": "number",
+        "unit": "hab.",
+        "approx": true,
+        "yearKey": "populationYear",
+        "sourceKey": "populationSource"
+      }
+    ],
+    "sources": [
+      "naturalearth",
+      "unwup"
+    ]
+  }
+}

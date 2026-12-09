@@ -1,0 +1,20 @@
+{
+  "$comment": "Superficies de referencia de los continentes (km²). Fuente: Wikipedia, artículo «Continent» (tabla de continentes por superficie), consultado en diciembre de 2026. América = América del Norte (24 709 000) + América del Sur (17 840 000).",
+  "source": "wikipedia-continentes",
+  "areas": {
+    "asia": 44579000,
+    "africa": 30221532,
+    "america": 42549000,
+    "antartida": 14000000,
+    "europa": 10180000,
+    "oceania": 8525989
+  },
+  "facts": {
+    "asia": ["Es el continente más extenso y más poblado: concentra cerca del 60 % de la población mundial.", "Alberga el punto más alto de la Tierra, el Everest, y el más bajo en tierra firme, la orilla del mar Muerto."],
+    "africa": ["Es el segundo continente en superficie y en población.", "La línea del ecuador y los dos trópicos lo atraviesan."],
+    "america": ["Se extiende desde el Ártico hasta el cabo de Hornos, cerca de la Antártida.", "Suele dividirse en América del Norte, América Central, el Caribe y América del Sur."],
+    "antartida": ["Es el continente más frío, seco y ventoso; no tiene población permanente.", "El Tratado Antártico (1959) reserva el continente para fines pacíficos y científicos."],
+    "europa": ["Es el segundo continente más pequeño, pero uno de los más densamente poblados.", "Su límite convencional con Asia sigue los montes Urales, el río Ural, el mar Caspio y el Cáucaso."],
+    "oceania": ["Es el continente más pequeño; Australia ocupa la mayor parte de su superficie.", "Incluye miles de islas agrupadas en Melanesia, Micronesia y Polinesia."]
+  }
+}
