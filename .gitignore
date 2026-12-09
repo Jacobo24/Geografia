@@ -1,0 +1,16 @@
+# Dependencias y compilación
+node_modules/
+dist/
+dev-dist/
+coverage/
+*.tsbuildinfo
+
+# Fuentes descargadas por «npm run data:fetch» (se regeneran; public/data sí se versiona)
+data-raw/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
